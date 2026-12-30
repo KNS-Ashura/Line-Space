@@ -1,9 +1,5 @@
-import { DomainPlaceholder } from "@/components/domain-placeholder";
+import { DomainCatalog } from "@/components/domain-catalog";
 
 export default function PyrogravurePage() {
-  return (
-    <div className="px-6 py-10">
-      <DomainPlaceholder slug="pyrogravure" />
-    </div>
-  );
+  return <DomainCatalog slug="pyrogravure" />;
 }

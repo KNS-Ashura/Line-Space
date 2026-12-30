@@ -167,3 +167,75 @@ body {
     transition: none;
   }
 }
+
+.domain-page,
+.article-page {
+  flex: 1;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+}
+
+.article-card {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--foreground);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.article-card:hover,
+.article-card:focus-visible {
+  transform: translateY(-4px);
+}
+
+.article-card-media,
+.article-page-media {
+  position: relative;
+  min-height: 16rem;
+  background: var(--background);
+}
+
+.article-card-media {
+  aspect-ratio: 1 / 1;
+}
+
+.article-page-media {
+  min-height: 22rem;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.article-card-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.1rem 1.2rem 1.3rem;
+}
+
+.article-page-crochet .article-page-media {
+  border-radius: 2rem;
+}
+
+.article-page-pyrogravure .article-page-media {
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
+}
+
+.article-page-javel .article-page-media {
+  border: 1px solid #2a2a2a;
+  box-shadow: 0 0 0 1px rgba(249, 115, 22, 0.25);
+}
+
+[data-theme="javel"] .article-card h2,
+[data-theme="javel"] .article-page h1,
+[data-theme="javel"] .domain-page h1 {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
