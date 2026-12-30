@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" role="img" aria-label="Illustration pyrogravure sur bois">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d3b4"/>
+      <stop offset="50%" stop-color="#d7b48a"/>
+      <stop offset="100%" stop-color="#c49a6c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#wood)"/>
+  <g fill="none" stroke="#b88858" stroke-width="3" opacity="0.45">
+    <path d="M40 80c120 40 80 120 200 150s80 90 210 70 140 80 310 40"/>
+    <path d="M20 260c140 30 90 110 230 130s120 80 240 50 160 90 300 40"/>
+    <path d="M30 470c130 50 100 100 240 120s90 90 230 70 150 70 280 30"/>
+    <path d="M10 700c150 40 90 110 250 130s110 80 250 50 160 80 290 20"/>
+    <path d="M40 930c120 30 100 90 230 110s130 70 250 40 150 60 270 20"/>
+  </g>
+  <g fill="none" stroke="#1c140e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M400 340c-20 70-90 120-90 210 0 78 40 140 90 190 50-50 90-112 90-190 0-90-70-140-90-210z"/>
+    <path d="M400 430v280"/>
+    <path d="M400 500c-40 20-70 50-86 86"/>
+    <path d="M400 500c40 20 70 50 86 86"/>
+    <path d="M400 580c-50 24-84 62-98 104"/>
+    <path d="M400 580c50 24 84 62 98 104"/>
+    <path d="M250 820h300"/>
+    <path d="M290 880h220"/>
+  </g>
+</svg>
