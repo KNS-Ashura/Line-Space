@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { ArticleView } from "@/components/article-view";
-import { getArticle } from "@/lib/articles";
+import { getArticle } from "@/lib/queries";
 import type { DomainSlug } from "@/lib/site";
 
 export async function ArticleRoute({
@@ -11,7 +11,7 @@ export async function ArticleRoute({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const article = getArticle(domain, slug);
+  const article = await getArticle(domain, slug);
 
   if (!article) {
     notFound();

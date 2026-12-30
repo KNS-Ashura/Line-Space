@@ -1,12 +1,12 @@
 import { ArticleCard } from "@/components/article-card";
-import { getArticlesByDomain } from "@/lib/articles";
+import { getArticlesByDomain } from "@/lib/queries";
 import { domains, type DomainSlug } from "@/lib/site";
 import { themes } from "@/lib/themes";
 
-export function DomainCatalog({ slug }: { slug: DomainSlug }) {
+export async function DomainCatalog({ slug }: { slug: DomainSlug }) {
   const domain = domains.find((item) => item.slug === slug);
   const theme = themes[slug];
-  const items = getArticlesByDomain(slug);
+  const items = await getArticlesByDomain(slug);
 
   if (!domain) {
     return null;

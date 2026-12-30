@@ -1,9 +1,10 @@
 import { Suspense } from "react";
 import { ArticleRoute } from "@/components/article-route";
-import { getArticlesByDomain } from "@/lib/articles";
+import { getArticlesByDomain } from "@/lib/queries";
 
-export function generateStaticParams() {
-  return getArticlesByDomain("crochet").map((article) => ({
+export async function generateStaticParams() {
+  const articles = await getArticlesByDomain("crochet");
+  return articles.map((article) => ({
     slug: article.slug,
   }));
 }
