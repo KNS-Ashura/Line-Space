@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { SiteImage } from "@/components/site-image";
 import { domains } from "@/lib/site";
 import { themes } from "@/lib/themes";
 
@@ -17,12 +17,9 @@ export function HomeColumns() {
             className="home-column"
           >
             <div className="home-column-media">
-              <Image
+              <SiteImage
                 src={domain.image}
                 alt={domain.imageAlt}
-                fill
-                unoptimized
-                className="object-cover"
                 sizes="(max-width: 767px) 100vw, 40vw"
               />
             </div>

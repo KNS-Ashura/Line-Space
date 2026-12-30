@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { SiteImage } from "@/components/site-image";
 import { formatPrice, type Article } from "@/lib/articles";
 import { domains } from "@/lib/site";
 
@@ -13,12 +13,9 @@ export function ArticleView({ article }: { article: Article }) {
     >
       <div className="mx-auto grid w-full max-w-5xl gap-10 px-6 py-12 lg:grid-cols-2">
         <div className="article-page-media relative">
-          <Image
+          <SiteImage
             src={article.image}
             alt={article.imageAlt}
-            fill
-            unoptimized
-            className="object-cover"
             sizes="(max-width: 1023px) 100vw, 50vw"
           />
         </div>

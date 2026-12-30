@@ -239,3 +239,80 @@ body {
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+
+.admin-shell {
+  flex: 1;
+  background: #f7f4ef;
+  color: #2b2420;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.admin-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+  border: 1px solid #ddd2c6;
+  border-radius: 0.8rem;
+  background: #fff;
+  padding: 0.75rem 0.9rem;
+  color: inherit;
+}
+
+.admin-form button,
+.admin-button,
+.admin-ghost,
+.admin-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.admin-form button,
+.admin-button {
+  border: 0;
+  background: #2b2420;
+  color: #fff;
+}
+
+.admin-ghost {
+  border: 1px solid #ddd2c6;
+  background: #fff;
+  color: inherit;
+}
+
+.admin-danger {
+  border: 0;
+  background: #9f2d2d;
+  color: #fff;
+}
+
+.admin-error {
+  color: #9f2d2d;
+}
+
+.admin-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid #e6dcd1;
+  border-radius: 1rem;
+  background: #fff;
+  padding: 1rem 1.1rem;
+}

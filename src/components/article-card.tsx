@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { SiteImage } from "@/components/site-image";
 import { formatPrice, type Article } from "@/lib/articles";
 
 export function ArticleCard({ article }: { article: Article }) {
@@ -10,12 +10,9 @@ export function ArticleCard({ article }: { article: Article }) {
       data-theme={article.domain}
     >
       <div className="article-card-media relative">
-        <Image
+        <SiteImage
           src={article.image}
           alt={article.imageAlt}
-          fill
-          unoptimized
-          className="object-cover"
           sizes="(max-width: 767px) 100vw, 33vw"
         />
       </div>
